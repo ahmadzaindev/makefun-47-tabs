@@ -13,6 +13,7 @@ winner is written to entry.txt.
 import os
 
 CANDIDATES = [
+    "One typo, 47 tabs: tab 3 was the answer, tabs 4 to 46 were me checking whether tab 3 could be trusted, tab 47 was this confession.",
     "The typo was 'recieve'; I opened 47 tabs to confirm whether "
     "I or E goes first, and by tab 30 I was researching who "
     "invented spelling, and by tab 47 whether he can be reached "
@@ -40,6 +41,7 @@ CANDIDATES = [
 # The escalation nobody saw coming: one fix becomes a research
 # programme.
 ESCALATION = ("by tab", "tab 30", "tab 31", "tab 40", "tab 47",
+              "this apology",
               "first 46", "46 languages", "cannot unknow",
               "grandmother", "whether he can be reached",
               "is english even real", "support group")
